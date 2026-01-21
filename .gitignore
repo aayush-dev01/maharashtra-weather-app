@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment / secrets
+.env
+config.py
+
+# OS / Editor
+.vscode/
+.DS_Store
+Thumbs.db

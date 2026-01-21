@@ -62,6 +62,7 @@ Background images are stored locally inside the assets/ folder
 ## Author
 
 Built by Aayush
+
 Weather data provided by OpenWeatherMap
 
 

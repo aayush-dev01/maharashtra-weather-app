@@ -6,6 +6,13 @@ The app shows **real-time weather information for cities across Maharashtra** us
 I focused on keeping the project simple, well-structured, and easy to understand while still looking presentable.
 
 ---
+## Screenshots
+
+### Main Dashboard
+![Maharashtra Weather App – Main View](screenshots/app1.png)
+
+### Weather State Example
+![Maharashtra Weather App – Weather View](screenshots/app2.png)
 
 ## What this project does
 
